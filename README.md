@@ -7,10 +7,10 @@ A macro-free Excel decision-support model for a fictional home-services marketpl
 ## Executive decision
 At the supplied illustrative assumptions, a 90% outsourced / 10% internal strategy with two eligible vendors has the lowest discounted economic cost among feasible base strategies. It serves 152,189 annual cases, costs $2,640,249, and saves $180,771 (6.4%) against the in-house control on an economic-cost basis. Expected on-time delivery is 97.26%; expected rework is 2.19%. Discounted economic savings are $169,288. These figures are simulation outputs, not realized savings. The 55% hybrid alternative costs $2,716,557, giving a lower-outsourcing option for a phased pilot.
 
-## Publication status
-Documentation and baseline results are published. The original Excel workbook and dashboard image must still be uploaded before the interactive Excel model can be downloaded here. Workbook SHA-256: `624dd6341a9dee6b83307b745d909749da68307d93814b0e5bb47c97467f3db0`.
+## Download and publication status
+[Download the interactive Excel workbook](Vendor_Scaled_Operations_Lab.xlsx). The workbook, baseline results and acceptance test plan are published. Excel desktop or Excel Online is required to edit assumptions and recalculate results; GitHub is a file host, not an Excel calculation engine. Dashboard preview image is not yet available in the repository.
 
-## Open and use (after workbook upload)
+## Open and use
 1. Download `Vendor_Scaled_Operations_Lab.xlsx` and open in Excel desktop or Excel Online with automatic calculation.
 2. Review **Read Me**, then change yellow input cells in Assumptions, Vendor Scorecard and Scenarios.
 3. Check QA. If FAIL, correct inputs before relying on the recommendation.
