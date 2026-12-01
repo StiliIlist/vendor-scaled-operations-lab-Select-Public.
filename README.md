@@ -1,1 +1,56 @@
-# vendor-scaled-operations-lab-Select-Public.
+# Vendor & Scaled Operations Decision Lab
+
+**Author:** Stilian Gorici | Independent operations management portfolio project
+
+A macro-free Excel decision-support model for a fictional home-services marketplace. It demonstrates make-or-buy analysis, vendor selection, commercial negotiation, capacity planning, performance governance, and program implementation. All inputs are synthetic; this is not Thumbtack data, an internal company model, or a claim about prior employment results.
+
+## Executive decision
+At the supplied illustrative assumptions, a 90% outsourced / 10% internal strategy with two eligible vendors has the lowest discounted economic cost among feasible base strategies. It serves 152,189 annual cases, costs $2,640,249, and saves $180,771 (6.4%) against the in-house control on an economic-cost basis. Expected on-time delivery is 97.26%; expected rework is 2.19%. Discounted economic savings are $169,288. These figures are simulation outputs, not realized savings. The 55% hybrid alternative costs $2,716,557, giving a lower-outsourcing option for a phased pilot.
+
+## Publication status
+Documentation and baseline results are published. The original Excel workbook and dashboard image must still be uploaded before the interactive Excel model can be downloaded here. Workbook SHA-256: `624dd6341a9dee6b83307b745d909749da68307d93814b0e5bb47c97467f3db0`.
+
+## Open and use (after workbook upload)
+1. Download `Vendor_Scaled_Operations_Lab.xlsx` and open in Excel desktop or Excel Online with automatic calculation.
+2. Review **Read Me**, then change yellow input cells in Assumptions, Vendor Scorecard and Scenarios.
+3. Check QA. If FAIL, correct inputs before relying on the recommendation.
+4. Review capacity, monthly economics, commercial model and sensitivity. Review the governance plan before executing.
+5. Restore the supplied assumptions to reproduce baseline outputs.
+
+## Workbook architecture
+| Sheet | Purpose |
+|---|---|
+| Dashboard | Executive recommendation and scenario results |
+| Assumptions | Editable demand, cost, performance, staffing and risk assumptions |
+| Scenarios | Seven editable alternatives |
+| Capacity | 84 scenario-month rows: demand, FTE, vendor allocations, fulfillment, quality |
+| Vendor Scorecard | Weighted vendor assessment, eligibility gates |
+| Monthly Economics | Labor, platform, fees, quality, service-impact, transition, discounted cost |
+| Commercial Model | Annual totals, risk/service gates and comparable-strategy ranking |
+| Sensitivity | Negotiation matrix and hybrid break-even vendor price |
+| Governance | Phased rollout, owners, service review, corrective action and replacement |
+| QA | Ten formula-driven checks and overall integrity gate |
+| Read Me | Competency mapping, usage and limitations |
+
+## Modeling methodology
+- Demand = baseline × scenario multiplier × (1 + monthly growth)^(month−1).
+- Internal staffing = ceiling(internal demand / productive monthly cases per FTE), capped by available FTE.
+- Vendor volumes = planned allocation limited by capacity. No automatic overflow or backlog.
+- Expected on-time and rework = volume-weighted provider rates, including internal delivery.
+- Economic cost = loaded labor + retained platform + vendor fees + rework + late impact + unserved impact + transition cost.
+- Present value discounts each month at the annual discount rate. Transition costs are modeled in month 1.
+- Vendor eligibility requires composite score, SLA, rework and risk gates. Feasibility also requires full fulfillment, blended service and concentration gates.
+- Only baseline-demand, baseline-price feasible strategies are ranked by present value. Demand surge and vendor inflation are diagnostic scenarios.
+- Sensitivity varies hybrid vendor pricing and the economic impact of unserved cases at fixed volumes; it is not an optimized allocation or forecast.
+
+## Red-team results
+The cheapest low-price strategy is rejected for poor service and vendor eligibility. The single-vendor exit scenario is rejected for concentration risk. The vendor price shock remains operationally feasible but exceeds control economic cost. The recommended high-outsourcing strategy is conditional on valid inputs and vendor capacity; conduct a phased pilot and validate assumptions before committing.
+
+## Nine competency areas
+Make/buy, negotiations, measurable vendor KPIs, vendor replacement, quality/CAPA, executive recommendations, multi-provider management, practical Agile or Waterfall methods, and implementation and risk governance.
+
+## Limits
+Deterministic expected-value model, not actual marketplace telemetry or enterprise BPO proof. No stochastic queueing, correlated vendor outages, automatic rerouting, backlog, tax/revenue model, or legal contracting advice. The late and unserved impacts are economic proxies, not necessarily cash expenses. Cash cost includes modeled remediation. No claim that vendor score weights or targets are industry standards. Fixed 12-month horizon and four illustrative providers. Workbook formulas were evaluated in the authoring environment; independent Excel compatibility/user acceptance testing is recommended.
+
+## Validation
+Baseline QA: 10/10 checks passed in the authoring environment. See [baseline results](baseline-results.csv) and [manual acceptance tests](TEST_PLAN.md). The workbook is the source of truth after input changes.
