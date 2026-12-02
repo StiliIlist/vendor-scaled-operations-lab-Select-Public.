@@ -15,7 +15,7 @@ A macro-free Excel decision-support model for a fictional home-services marketpl
 At the supplied illustrative assumptions, a 90% outsourced / 10% internal strategy with two eligible vendors has the lowest discounted economic cost among feasible base strategies. It serves 152,189 annual cases, costs $2,640,249, and saves $180,771 (6.4%) against the in-house control on an economic-cost basis. Expected on-time delivery is 97.26%; expected rework is 2.19%. Discounted economic savings are $169,288. These figures are simulation outputs, not realized savings. The 55% hybrid alternative costs $2,716,557, giving a lower-outsourcing option for a phased pilot.
 
 ## Download and publication status
-[Download the interactive Excel workbook](Vendor_Scaled_Operations_Lab.xlsx). The workbook, baseline results and acceptance test plan are published. Excel desktop or Excel Online is required to edit assumptions and recalculate results; GitHub is a file host, not an Excel calculation engine. Dashboard preview image is not yet available in the repository.
+[Download the interactive Excel workbook](Vendor_Scaled_Operations_Lab.xlsx). The workbook, baseline results and acceptance test plan are published. Excel desktop or Excel Online is required to edit assumptions and recalculate results; GitHub is a file host, not an Excel calculation engine. The dashboard preview is available below.
 
 ## Open and use
 1. Download `Vendor_Scaled_Operations_Lab.xlsx` and open in Excel desktop or Excel Online with automatic calculation.
@@ -61,3 +61,20 @@ Deterministic expected-value model, not actual marketplace telemetry or enterpri
 
 ## Validation
 Baseline QA: 10/10 checks passed in the authoring environment. See [baseline results](baseline-results.csv) and [manual acceptance tests](TEST_PLAN.md). The workbook is the source of truth after input changes.
+
+
+## Reviewer guide and worked example
+
+![Executive dashboard preview](dashboard-preview%283%29.png)
+
+**Decision question:** Which comparable operating mix minimizes economic cost while meeting service and risk constraints?
+
+Example: the baseline in-house economic cost of $2,821,019.86 minus the feasible outsource-heavy cost of $2,640,249.36 equals $180,770.50 (6.41%). This is a modeled economic saving, not a realized cash saving. Concentration is measured within outsourced volume, not all cases. Review the [acceptance tests](TEST_PLAN.md) for input perturbations; interactive Excel execution has not been independently verified.
+
+### File map
+- `Vendor_Scaled_Operations_Lab.xlsx`: editable model, assumptions, decision gates and QA.
+- `baseline-results.csv`: baseline scenario output snapshot, not live calculation.
+- `dashboard-preview(3).png`: illustrative dashboard screenshot.
+- `TEST_PLAN.md`: proposed manual tests and expected behavior.
+- `PORTFOLIO.md`: curated project navigation.
+- `.gitignore`: excludes temporary spreadsheet files.
