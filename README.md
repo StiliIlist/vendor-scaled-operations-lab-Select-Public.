@@ -78,3 +78,6 @@ Example: the baseline in-house economic cost of $2,821,019.86 minus the feasible
 - `TEST_PLAN.md`: proposed manual tests and expected behavior.
 - `PORTFOLIO.md`: curated project navigation.
 - `.gitignore`: excludes temporary spreadsheet files.
+
+## Continuous improvement update
+[Baseline reconciliation script](validate_baseline.py) and [automated model QA](.github/workflows/model-qa.yml) added. Snapshot arithmetic was independently reconciled; workbook recalculation remains unverified.
