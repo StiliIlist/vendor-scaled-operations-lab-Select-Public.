@@ -26,3 +26,21 @@ Portfolio projects demonstrate analytical methods and prototype design, not auto
 - [SQL joins](https://github.com/StiliIlist/practice-it-sql-joins-3085459): attributed LinkedIn Learning coursework.
 
 The original projects' READMEs include review guidance and distinguish observed implementation from reference examples and proposed tests.
+
+## Continuous improvement register
+
+Each original project maintains a dated retrospective improvement log, with verified scoped QA evidence and open corrective actions.
+
+| Project | Improvement history |
+|---|---|
+| vendor-scaled-operations-lab-Select-Public. | [Improvement log](https://github.com/StiliIlist/vendor-scaled-operations-lab-Select-Public./blob/main/IMPROVEMENT_LOG.md) |
+| workplace-operations-command-center | [Improvement log](https://github.com/StiliIlist/workplace-operations-command-center/blob/main/IMPROVEMENT_LOG.md) |
+| retail-company-a-case-study | [Improvement log](https://github.com/StiliIlist/retail-company-a-case-study/blob/main/IMPROVEMENT_LOG.md) |
+| InvoiceMaker | [Improvement log](https://github.com/StiliIlist/InvoiceMaker/blob/main/IMPROVEMENT_LOG.md) |
+| storewise-inventory-app | [Improvement log](https://github.com/StiliIlist/storewise-inventory-app/blob/main/IMPROVEMENT_LOG.md) |
+| house-flipping-calculator | [Improvement log](https://github.com/StiliIlist/house-flipping-calculator/blob/main/IMPROVEMENT_LOG.md) |
+| data-center-operations-framework | [Improvement log](https://github.com/StiliIlist/data-center-operations-framework/blob/main/IMPROVEMENT_LOG.md) |
+| RecipeBook | [Improvement log](https://github.com/StiliIlist/RecipeBook/blob/main/IMPROVEMENT_LOG.md) |
+| ProdcutionGrid | [Improvement log](https://github.com/StiliIlist/ProdcutionGrid/blob/main/IMPROVEMENT_LOG.md) |
+
+Coursework attribution is preserved; private repositories are excluded. Eight projects have recorded successful scoped QA executions; Production Grid remains unresolved. These are recorded historical results, not a live status indicator.
