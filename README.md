@@ -1,5 +1,12 @@
 # Vendor & Scaled Operations Decision Lab
 
+[Operations Management Portfolio — featured projects](https://github.com/StiliIlist/vendor-scaled-operations-lab-Select-Public./blob/main/PORTFOLIO.md)
+
+**Project type:** Independent decision-support model; synthetic data.
+
+**Quick review:** [Excel workbook](Vendor_Scaled_Operations_Lab.xlsx) · [Baseline scenarios](baseline-results.csv) · [Acceptance tests](TEST_PLAN.md)
+
+
 **Author:** Stilian Gorici | Independent operations management portfolio project
 
 A macro-free Excel decision-support model for a fictional home-services marketplace. It demonstrates make-or-buy analysis, vendor selection, commercial negotiation, capacity planning, performance governance, and program implementation. All inputs are synthetic; this is not Thumbtack data, an internal company model, or a claim about prior employment results.
