@@ -81,3 +81,6 @@ Example: the baseline in-house economic cost of $2,821,019.86 minus the feasible
 
 ## Continuous improvement update
 [Baseline reconciliation script](validate_baseline.py) and [automated model QA](.github/workflows/model-qa.yml) added. Snapshot arithmetic was independently reconciled; workbook recalculation remains unverified.
+
+## Continuous improvement history
+[Improvement log](IMPROVEMENT_LOG.md) — dated changes, scoped QA evidence, unresolved defects and next actions.
