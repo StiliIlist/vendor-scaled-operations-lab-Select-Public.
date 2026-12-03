@@ -11,6 +11,17 @@
 
 A macro-free Excel decision-support model for a fictional home-services marketplace. It demonstrates make-or-buy analysis, vendor selection, commercial negotiation, capacity planning, performance governance, and program implementation. All inputs are synthetic; this is not Thumbtack data, an internal company model, or a claim about prior employment results.
 
+## Management case brief
+**Situation / task:** Minimize modeled economic cost subject to service, eligibility and concentration gates.
+
+**Analysis / solution:** Seven scenarios compare cost, PV cost, on-time performance, rework and risk.
+
+**Recommendation / illustrative result:** Outsource-heavy yields $180,770.50 modeled savings versus in-house; reject the cheaper low-price vendor because risk and service gates fail.
+
+**Validation and lessons:** CSV QA verifies arithmetic and rank, not independent Excel recalculation or real supplier results.
+
+[Continuous improvement history](IMPROVEMENT_LOG.md)
+
 ## Executive decision
 At the supplied illustrative assumptions, a 90% outsourced / 10% internal strategy with two eligible vendors has the lowest discounted economic cost among feasible base strategies. It serves 152,189 annual cases, costs $2,640,249, and saves $180,771 (6.4%) against the in-house control on an economic-cost basis. Expected on-time delivery is 97.26%; expected rework is 2.19%. Discounted economic savings are $169,288. These figures are simulation outputs, not realized savings. The 55% hybrid alternative costs $2,716,557, giving a lower-outsourcing option for a phased pilot.
 
