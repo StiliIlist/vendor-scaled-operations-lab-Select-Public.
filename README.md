@@ -95,3 +95,6 @@ Example: the baseline in-house economic cost of $2,821,019.86 minus the feasible
 
 ## Continuous improvement history
 [Improvement log](IMPROVEMENT_LOG.md) — dated changes, scoped QA evidence, unresolved defects and next actions.
+
+## Economic cost stress test
+[Cost headroom model](cost_headroom.py) tests 0–10% increases in total modeled outsource-heavy economic cost, holding service and risk gates fixed. Headroom is $180,770.50, or 6.85% of candidate economic cost. This is not a vendor-price elasticity. Run `python cost_headroom.py`; the automated workflow executes the checks.
